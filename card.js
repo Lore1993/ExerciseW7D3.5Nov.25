@@ -29,11 +29,12 @@ function renderCart() {
       "list-group-item",
       "bg-primary",
       "text-white",
-      "border-0",
+      "border-1",
       "d-flex",
       "justify-content-between",
       "align-items-center"
     );
+    
     cartItem.dataset.asin = book.asin;
     cartItem.innerText = `${book.title} - € ${book.price}`;
 
